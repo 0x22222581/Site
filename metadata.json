@@ -1,0 +1,6 @@
+{
+  "name": "EstateAI",
+  "description": "Premium SaaS AI-assistant for realtors. Generates luxury property listings, SEO content, and social media posts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
